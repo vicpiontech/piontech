@@ -42,13 +42,13 @@ const Hero2 = (props) => {
                                     </Link>
                                 </li>
                                 <li>
-                                    <a className="hotline_block" href="tel:+254723029744">
+                                    <a className="hotline_block" href="tel:+254724101814">
                                         <span className="hotline_icon">
                                             <i className="fa-solid fa-phone-volume"></i>
                                         </span>
                                         <span className="hotline_content">
                                             <small>CALL OUR SPECIALISTS</small>
-                                            <strong className="text-white">(+254) 723 029 744</strong>
+                                            <strong className="text-white">(+254) 724 101 814</strong>
                                         </span>
                                     </a>
                                 </li>
