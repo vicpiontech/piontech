@@ -4,6 +4,7 @@ import Hero2 from '../components/hero2/hero2';
 import FeaturePartners from '../components/software-company-components/FeaturePartners';
 import ServiceSection from '../components/software-company-components/ServiceSection/ServiceSection';
 import About from '../components/software-company-components/about/about';
+import ClientSection from '../components/ClientSection';
 import ProcessTechnology from '../components/software-company-components/ProcessTechnology/ProcessTechnology';
 import FaqSection from '../components/software-company-components/FaqSection/FaqSection';
 import ContactSection from '../components/software-company-components/ContactSection';
@@ -22,6 +23,7 @@ const HomePage = () => {
                     <FeaturePartners />
                     <ServiceSection />
                     <About />
+                    <ClientSection />
                     <ProcessTechnology />
                     <FaqSection />
                     <ContactSection />
