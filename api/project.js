@@ -32,6 +32,9 @@ import cImg1 from 'public/images/case/case_image_1.webp'
 import cImg2 from 'public/images/case/case_image_2.webp'
 import cImg3 from 'public/images/case/case_image_3.webp'
 import cImg4 from 'public/images/case/case_image_4.webp'
+import winasCase from 'public/images/case/winas-sacco-security.webp'
+import ilriCase from 'public/images/case/ilri-gate-automation.webp'
+import kemriCase from 'public/images/case/kemri-gate-systems.webp'
 
 import sameerAfrica from 'public/images/clients/sameer_africa-logo.png'
 import ilri from 'public/images/clients/ilri_logo.png'
@@ -716,7 +719,7 @@ const Project = [
     },
     {
         Id: '20',
-        pImg: pImg7,
+        pImg: winasCase,
         title: 'Security Systems across 15+ Branches',
         slug: 'winas-sacco-branch-security-systems',
         sub: 'Banking & Finance',
@@ -745,11 +748,11 @@ const Project = [
             'Biometric access control, electric fence and alarm systems in operation.',
             'LAN and structured cabling systems installed.'
         ],
-        partners: []
+        partners: ['ZKTECO', 'AJAX Systems']
     },
     {
         Id: '21',
-        pImg: pImg8,
+        pImg: ilriCase,
         title: 'Biometric Gate Automation for Pedestrian & Vehicle Lanes',
         slug: 'ilri-biometric-gate-automation',
         sub: 'Agricultural Research & Development',
@@ -778,11 +781,11 @@ const Project = [
             'Custom workflows integrated with the client’s Active Directory.',
             'Visitor management and biometric time-and-attendance workflows integrated.'
         ],
-        partners: []
+        partners: ['ZKTECO', 'Veze Auto Door']
     },
     {
         Id: '22',
-        pImg: pImg9,
+        pImg: kemriCase,
         title: 'Automated Gate Systems & Access Control',
         slug: 'kemri-automated-gate-systems-access-control',
         sub: 'Health Research & Public Health',
@@ -813,7 +816,7 @@ const Project = [
             '33-zone walk-through metal detectors and induction loop detectors installed.',
             'Branded RFID access cards issued to staff.'
         ],
-        partners: []
+        partners: ['ZKTECO', 'Aratek']
     }
 ];
 
