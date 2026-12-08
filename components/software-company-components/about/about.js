@@ -155,7 +155,7 @@ const About = (props) => {
                       return (
                         <li key={partner}>
                           {logo ? (
-                            <Image src={logo.src} alt={partner} width={120} height={40} style={{ objectFit: 'contain' }} />
+                            <Image src={logo.src} alt={partner} width={160} height={56} style={{ objectFit: 'contain' }} />
                           ) : (
                             <span className="partner_logo_placeholder" aria-hidden="true">{partnerMonogram(partner)}</span>
                           )}
