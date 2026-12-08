@@ -24,7 +24,8 @@
 	background-color: var(--bs-white);
 	border-radius: var(--bs-border-radius);
 	&:hover {
-		box-shadow: 0 8px 15px 0 rgba(3, 11, 76, 0.08);
+		transform: translateY(-2px);
+		box-shadow: var(--shadow-sm);
 	}
 	img {
 		max-width: 124px;

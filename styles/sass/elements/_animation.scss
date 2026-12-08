@@ -49,7 +49,7 @@
 }
 .hueRotate {
   animation: hueRotate 3s linear infinite;
-  background: linear-gradient(0deg, #FAEC60, #F3A338, #F37528, #F44380, #BE3DB3, #0044EB, #5A71F1, #439EFF);
+  background: linear-gradient(0deg, #FAEC60, #F3A338, #F37528, #F44380, #0044EB, #23BABF, #439EFF);
 }
 
 // Ripple Effect
@@ -178,6 +178,60 @@
 }
 .preloader .loader-logo img {
   max-width: 65%;
+}
+
+/* Hero entrance — runs once on load. */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll reveal — elements are visible by default; JS adds .reveal only when
+   IntersectionObserver is available, and .is-visible when they enter view.
+   If JS fails, no .reveal class is ever added and content stays visible.
+   The double-class transition rules below outrank the components' own
+   transitions so the fade runs at the reveal timing, not theirs. */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.heading_block.reveal,
+.service_block_2.reveal,
+.service_card.reveal,
+.service_portfolio_card.reveal,
+.portfolio_block.reveal,
+.iconbox_block.reveal,
+.client_logo_item.reveal {
+  transition: opacity 0.6s var(--ease-standard), transform 0.6s var(--ease-standard), box-shadow var(--duration-standard) var(--ease-standard);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .software_company_hero_section .content_wrap > * {
+    animation: none;
+  }
+  /* Rest the site's looping decorations too. */
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 /* 2.01 - Template CSS Animations - End
 ================================================== */

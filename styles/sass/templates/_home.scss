@@ -34,7 +34,7 @@
 	padding: 50px;
 	background-color: var(--bs-white);
 	border-radius: var(--bs-border-radius);
-	box-shadow: 0 4px 23px 0 rgba(174, 191, 210, 0.3);
+	box-shadow: var(--shadow-md);
 	.title_text {
 		font-size: 45px;
 		font-weight: 700;

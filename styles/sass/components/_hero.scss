@@ -221,6 +221,25 @@
 	position: relative;
 	padding: 125px 0 125px;
 	background-color: var(--bs-dark);
+	/* Hero entrance: content rises once on load, staggered. */
+	.content_wrap > * {
+		animation: heroRise 0.7s var(--ease-standard) both;
+	}
+	.content_wrap > *:nth-child(2) {
+		animation-delay: 0.08s;
+	}
+	.content_wrap > *:nth-child(3) {
+		animation-delay: 0.16s;
+	}
+	.content_wrap > *:nth-child(4) {
+		animation-delay: 0.24s;
+	}
+	.content_wrap > *:nth-child(5) {
+		animation-delay: 0.32s;
+	}
+	.content_wrap > *:nth-child(6) {
+		animation-delay: 0.4s;
+	}
 	h1 {
 		font-size: 56px;
 		line-height: 70px;
@@ -344,6 +363,13 @@
 		color: var(--bs-white);
 		justify-content: center;
 		background-color: #FF3B30;
+		transition: transform var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard);
+	}
+	&:hover {
+		.hotline_icon {
+			transform: scale(1.06);
+			background-color: var(--bs-primary);
+		}
 	}
 	.hotline_content {
 		display: flex;

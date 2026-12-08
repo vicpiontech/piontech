@@ -59,13 +59,13 @@ const About = (props) => {
                 <div className="about_funfact_counter">
                 <div className="funfact_item">
                   <div className="counter_value">
-                    <span className="odometer" data-count={deliveredCount}>0</span>
+                    <span className="odometer" data-count={deliveredCount}>{deliveredCount}</span>
                   </div>
                   <h3 className="funfact_title mb-0">Projects Delivered</h3>
                 </div>
                 <div className="funfact_item">
                   <div className="counter_value">
-                    <span className="odometer" data-count={serviceLineCount}>0</span>
+                    <span className="odometer" data-count={serviceLineCount}>{serviceLineCount}</span>
                   </div>
                   <h3 className="funfact_title mb-0">Service Lines</h3>
                 </div>

@@ -71,9 +71,20 @@
 			letter-spacing: 1px;
 			font-family: 'Axiforma SemiBold';
 			>a {
+				/* Underline draws under the text only, not the icon. */
+				.icon_list_text {
+					display: inline;
+					background-size: 0 100%;
+					backface-visibility: hidden;
+					background-position-y: -2px;
+					background-repeat: no-repeat;
+					transition: background-size 0.6s cubic-bezier(0.215, 0.61, 0.355, 1);
+					background-image: linear-gradient(transparent calc(100% - 2px), currentColor 2px);
+				}
 				&:hover {
-					text-decoration: underline;
-					text-decoration-thickness: 1px;
+					.icon_list_text {
+						background-size: 100% 100%;
+					}
 				}
 			}
 		}
@@ -103,8 +114,15 @@
 		font-family: 'Axiforma Medium';
 		a {
 			color: currentColor;
+			display: inline;
+			background-size: 0 100%;
+			backface-visibility: hidden;
+			background-position-y: -2px;
+			background-repeat: no-repeat;
+			transition: background-size 0.6s cubic-bezier(0.215, 0.61, 0.355, 1);
+			background-image: linear-gradient(transparent calc(100% - 2px), currentColor 2px);
 			&:hover {
-				text-decoration: underline;
+				background-size: 100% 100%;
 			}
 		}
 	}
@@ -218,7 +236,7 @@
 			content: "";
 			position: absolute;
 			animation: hueRotate 6s linear infinite;
-			background: linear-gradient(45deg, #FAEC60, #F3A338, #F37528, #F44380, #BE3DB3, #0044EB, #5A71F1, #439EFF);
+			background: linear-gradient(45deg, #FAEC60, #F3A338, #F37528, #F44380, #0044EB, #23BABF, #439EFF);
 		}
 	}
 
@@ -238,8 +256,15 @@
 		color: var(--bs-white);
 		a {
 			color: currentColor;
+			display: inline;
+			background-size: 0 100%;
+			backface-visibility: hidden;
+			background-position-y: -2px;
+			background-repeat: no-repeat;
+			transition: background-size 0.6s cubic-bezier(0.215, 0.61, 0.355, 1);
+			background-image: linear-gradient(transparent calc(100% - 2px), currentColor 2px);
 			&:hover {
-				text-decoration: underline;
+				background-size: 100% 100%;
 			}
 		}
 	}

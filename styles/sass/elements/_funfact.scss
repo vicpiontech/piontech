@@ -4,8 +4,8 @@
 	position: relative;
 	padding: 40px 40px 30px;
 	background-color: var(--bs-white);
-	border-radius: var(--bs-border-radius-sm);
-	box-shadow: 0 4px 23px 0 rgba(174, 191, 210, 0.30);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-md);
 	.funfact_icon {
 		height: 80px;
 		margin-bottom: 59px;
@@ -62,7 +62,7 @@
 	align-items: center;
 	border-radius: 50px;
 	justify-content: space-between;
-	box-shadow: 0px 5px 10px 0 rgba(0, 0, 0, 0.15);
+	box-shadow: var(--shadow-sm);
 	.funfact_content {
 		gap: 10px;
 		padding: 0 40px;

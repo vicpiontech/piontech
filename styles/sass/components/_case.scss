@@ -8,7 +8,15 @@
 	border-radius: var(--bs-border-radius);
 	position: sticky;
 	top: 100px;
-	box-shadow: 0 4px 23px 0 rgba(2, 9, 63, 0.16);
+	box-shadow: var(--shadow-md);
+	transition: transform var(--duration-standard) var(--ease-standard), box-shadow var(--duration-standard) var(--ease-standard);
+	&:hover {
+		transform: translateY(-2px);
+		box-shadow: var(--shadow-lg);
+		.case_study_image img {
+			transform: scale(1.03);
+		}
+	}
 	&:not(:last-child) {
 		margin-bottom: 30px;
 	}
@@ -18,11 +26,13 @@
 		max-width: 465px;
 		align-self: stretch;
 		display: flex;
+		overflow: hidden;
 		img {
 			display: block;
 			width: 100%;
 			height: 100%;
 			object-fit: cover;
+			transition: transform 0.6s var(--ease-standard);
 		}
 	}
 	.case_study_content {
@@ -69,7 +79,7 @@
 			display: inline-flex;
 			justify-content: center;
 			background-color: var(--bs-white);
-			box-shadow: 0 4px 23px 0 rgba(174, 191, 210, 0.3);
+			box-shadow: var(--shadow-sm);
 			img {
 				max-width: 140px;
 				max-height: 48px;

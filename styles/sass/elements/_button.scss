@@ -18,7 +18,7 @@
 	font-size: 14px;
 	overflow: hidden;
 	font-weight: 600;
-	transition: 300ms;
+	transition: var(--bs-transition);
 	position: relative;
 	align-items: center;
 	letter-spacing: 1px;
@@ -54,10 +54,18 @@
 		transform: translateY(-2px);
 		background-color: var(--bs-primary);
 		border: 1px solid var(--bs-primary);
-		box-shadow: 0 10px 30px 0 rgba(0, 68, 235, 0.26);
+		box-shadow: var(--shadow-md);
 		.btn_label {
 			transform: translateY(-81%);
 		}
+	}
+	&:active {
+		transform: translateY(0) scale(0.98);
+		box-shadow: var(--shadow-sm);
+	}
+	&:focus-visible {
+		outline: none;
+		box-shadow: var(--focus-ring);
 	}
 }
 
@@ -92,9 +100,18 @@
 	border-color: var(--bs-border-color);
 	&:hover {
 		color: var(--bs-white);
+		transform: translateY(-2px);
 		border-color: var(--bs-primary);
 		background-color: var(--bs-primary);
-		box-shadow: 0 10px 30px 0 rgba(0, 68, 235, 0.26);
+		box-shadow: var(--shadow-md);
+	}
+	&:active {
+		transform: translateY(0) scale(0.98);
+		box-shadow: var(--shadow-sm);
+	}
+	&:focus-visible {
+		outline: none;
+		box-shadow: var(--focus-ring);
 	}
 }
 // Button Outline - End
@@ -125,6 +142,9 @@
 			color: var(--bs-white);
 			background-color: var(--bs-primary);
 		}
+	}
+	&:active {
+		transform: translateY(1px);
 	}
 }
 // Button Unfill - End

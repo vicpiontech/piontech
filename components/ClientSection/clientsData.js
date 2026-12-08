@@ -5,17 +5,21 @@
 
 import winasSacco from 'public/images/clients/client_logo_1.webp';
 import ilri from 'public/images/clients/ilri_logo.png';
+// NOTE: client_logo_2.webp is the Unity Homes logo, not ICRAF's. ICRAF keeps
+// this import only because no genuine ICRAF logo could be obtained from an
+// official source (worldagroforestry.org now serves the Landscape Alliance
+// rebrand); swap it for the real ICRAF artwork when supplied.
 import icraf from 'public/images/clients/client_logo_2.webp';
 import kemri from 'public/images/clients/kemri.png';
 import machakosUniversity from 'public/images/clients/logo-mksu.png';
 import cosmos from 'public/images/clients/Cosmos-Identity-Col.png';
-import unityHomes from 'public/images/clients/client_logo_3.webp';
+import unityHomes from 'public/images/clients/client_logo_2.webp';
 import pdmHoldings from 'public/images/clients/pdmholdings.png';
 import cicGroup from 'public/images/clients/CIC_Group_Logo.png';
 import caf from 'public/images/clients/Confederation_of_African_Football_logo.svg.webp';
 import dowChemicals from 'public/images/clients/client_logo_4.webp';
-import ketraco from 'public/images/clients/client_logo_5.webp';
-import resolutionInsurance from 'public/images/clients/client_logo_6.webp';
+import ketraco from 'public/images/clients/ketraco-logo.webp';
+import resolutionInsurance from 'public/images/clients/client_logo_3.webp';
 import sifanet from 'public/images/clients/sifanetsystems.png';
 
 export const clients = [

@@ -39,6 +39,18 @@ textarea:active {
 	outline: none;
 }
 
+/* Visible keyboard focus — the rules above remove outlines for mouse users;
+   keyboard users get one consistent ring instead of none. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+	outline: 2px solid var(--bs-primary);
+	outline-offset: 2px;
+}
+
 img:not([draggable]),
 embed,
 object,

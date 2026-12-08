@@ -348,7 +348,7 @@
 		content: '';
 		position: absolute;
 		animation: hueRotate 6s linear infinite;
-		background: linear-gradient(45deg, #FAEC60, #F3A338, #F37528, #F44380, #BE3DB3, #0044EB, #5A71F1, #439EFF);
+		background: linear-gradient(45deg, #FAEC60, #F3A338, #F37528, #F44380, #0044EB, #23BABF, #439EFF);
 	}
 
 	&+main {
@@ -568,7 +568,7 @@
 	.stricked-menu {
 		padding: 10px 0;
 		background-color: var(--bs-white);
-		box-shadow: 0 4px 23px 0 rgba(174, 191, 210, 0.3);
+		box-shadow: var(--shadow-md);
 	}
 
 	.container {
@@ -584,12 +584,14 @@
 			padding: 12px 20px;
 			border-radius: 50px;
 			border: 1px solid transparent;
+			transition: var(--bs-transition);
 		}
 
 		&:hover,
 		&.active {
 			>a {
 				border-color: var(--bs-border-color);
+				background-color: rgba(0, 68, 235, 0.06);
 			}
 		}
 	}
@@ -604,6 +606,7 @@
 			&.active {
 				>a {
 					border-color: #1B2155;
+					background-color: rgba(255, 255, 255, 0.08);
 				}
 			}
 		}
