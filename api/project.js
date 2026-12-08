@@ -44,6 +44,7 @@ import machakosUniversity from 'public/images/clients/logo-mksu.png'
 import kemri from 'public/images/clients/kemri.png'
 import landscapeAlliance from 'public/images/clients/landscapealliance.png'
 import ringcentral from 'public/images/clients/client_logo_6.webp'
+import winasSacco from 'public/images/clients/client_logo_1.webp'
 import siteLogo from 'public/images/site_logo/site_logo.svg'
 
 const Project = [
@@ -712,6 +713,107 @@ const Project = [
             'Clear service reporting for every channel'
         ],
         partners: ['RingCentral', 'freshdesk', 'Asterisk', 'Yeastar', 'KIOUDIP']
+    },
+    {
+        Id: '20',
+        pImg: pImg7,
+        title: 'Security Systems across 15+ Branches',
+        slug: 'winas-sacco-branch-security-systems',
+        sub: 'Banking & Finance',
+        thumb1: 'Integrated Security Solutions',
+        thumb2: 'Winas Sacco Limited',
+        category: 'integrated-security-solutions',
+        client: 'Winas Sacco Limited',
+        clientLogo: winasSacco,
+        service: 'Integrated Security Solutions',
+        serviceSlug: 'integrated-security-solutions',
+        Industry: 'Banking & Finance',
+        Country: 'Kenya',
+        Year: 'To be confirmed',
+        Duration: 'To be confirmed',
+        summary: 'Installation, configuration, maintenance and quarterly servicing of security systems across 15+ branches in 5+ counties, covering enterprise surveillance, biometric access control, electric fencing and structured cabling.',
+        description: "Provision of installation, configuration, maintenance and quarterly servicing of all security systems across the Sacco's branches (over 15 branches across over 5 counties). These security systems include enterprise surveillance systems with local and central (remote) archiving, biometric access control systems, electric fence and alarm systems, LAN and structured cabling systems.",
+        scope: [
+            'Installation, configuration, maintenance and quarterly servicing of security systems across 15+ branches in 5+ counties.',
+            'Enterprise surveillance with local and central remote archiving.',
+            'Biometric access control, electric fence and alarm systems.',
+            'LAN and structured cabling systems.'
+        ],
+        outcomes: [
+            'Security systems installed, configured and maintained across 15+ branches in 5+ counties.',
+            'Enterprise surveillance with local and central remote archiving in place.',
+            'Biometric access control, electric fence and alarm systems in operation.',
+            'LAN and structured cabling systems installed.'
+        ],
+        partners: []
+    },
+    {
+        Id: '21',
+        pImg: pImg8,
+        title: 'Biometric Gate Automation for Pedestrian & Vehicle Lanes',
+        slug: 'ilri-biometric-gate-automation',
+        sub: 'Agricultural Research & Development',
+        thumb1: 'Integrated Security Solutions',
+        thumb2: 'International Livestock Research Institute',
+        category: 'integrated-security-solutions',
+        client: 'International Livestock Research Institute',
+        clientLogo: ilri,
+        service: 'Integrated Security Solutions',
+        serviceSlug: 'integrated-security-solutions',
+        Industry: 'Agricultural Research & Development',
+        Country: 'Nairobi, Kenya',
+        Year: 'To be confirmed',
+        Duration: 'To be confirmed',
+        summary: 'Biometric gate automation for pedestrian and vehicle entry/exit lanes, with security surveillance, internal biometric access control and custom workflow integrations with Active Directory, visitor management and time-and-attendance systems.',
+        description: "Biometric systems-based gate automation for both pedestrian and vehicle in & out lanes, security surveillance and internal biometric access control systems, with custom integrations for custom workflows with the client's AD system. Included integration and development of custom workflows with visitor management systems as well as biometric clock-in systems.",
+        scope: [
+            'Biometric gate automation for pedestrian and vehicle entry/exit lanes.',
+            'Security surveillance and internal biometric access control systems.',
+            'Custom workflow integrations with the client’s Active Directory.',
+            'Visitor management and biometric time-and-attendance workflow integration.'
+        ],
+        outcomes: [
+            'Biometric gate automation in place for pedestrian and vehicle entry/exit lanes.',
+            'Security surveillance and internal biometric access control systems installed.',
+            'Custom workflows integrated with the client’s Active Directory.',
+            'Visitor management and biometric time-and-attendance workflows integrated.'
+        ],
+        partners: []
+    },
+    {
+        Id: '22',
+        pImg: pImg9,
+        title: 'Automated Gate Systems & Access Control',
+        slug: 'kemri-automated-gate-systems-access-control',
+        sub: 'Health Research & Public Health',
+        thumb1: 'Integrated Security Solutions',
+        thumb2: 'Kenya Medical Research Institute',
+        category: 'integrated-security-solutions',
+        client: 'Kenya Medical Research Institute',
+        clientLogo: kemri,
+        service: 'Integrated Security Solutions',
+        serviceSlug: 'integrated-security-solutions',
+        Industry: 'Health Research & Public Health',
+        Country: 'Nairobi, Kenya',
+        Year: 'To be confirmed',
+        Duration: 'To be confirmed',
+        summary: 'Design, installation, maintenance and support of automated gate systems, including boom barriers, hydraulic bollards, facial-recognition terminals, turnstiles, metal detectors and branded staff RFID cards.',
+        description: "Design, installation and maintenance/support and servicing of automated gate systems. Project included the following deliverables: automatic traffic boom barriers, automatic hydraulic bollards, facial recognition access control reader terminals, LED traffic light systems (green & red), pedestrians' full-height turnstiles, 33-zone walk-through metal detectors, induction loop detectors, branded access control RFID cards for staff.",
+        scope: [
+            'Design, installation, maintenance, support and servicing of automated gate systems.',
+            'Automatic traffic boom barriers, hydraulic bollards and green/red LED traffic lights.',
+            'Facial-recognition access-control reader terminals and pedestrian full-height turnstiles.',
+            '33-zone walk-through metal detectors and induction loop detectors.',
+            'Branded RFID access cards for staff.'
+        ],
+        outcomes: [
+            'Automated gate systems designed, installed and maintained.',
+            'Boom barriers, hydraulic bollards and LED traffic lights in place.',
+            'Facial-recognition terminals and full-height turnstiles in operation.',
+            '33-zone walk-through metal detectors and induction loop detectors installed.',
+            'Branded RFID access cards issued to staff.'
+        ],
+        partners: []
     }
 ];
 

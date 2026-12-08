@@ -24,6 +24,9 @@ const About = (props) => {
   const deliveredCount = Project.filter(project => project.status === 'completed').length;
   const serviceLineCount = new Set(Project.map(project => project.category)).size;
 
+  const FEATURED_CASE_STUDY_SLUGS = ['winas-sacco-branch-security-systems', 'ilri-biometric-gate-automation', 'kemri-automated-gate-systems-access-control'];
+  const featuredCaseStudies = FEATURED_CASE_STUDY_SLUGS.map(slug => Project.find(project => project.slug === slug)).filter(Boolean);
+
   return (
     <section className="about_and_case_section section_space section_decoration bg-dark" style={{ backgroundImage: `url(${'/images/backgrounds/bg_image_2.webp'})` }}>
       <div className="container">
@@ -110,7 +113,7 @@ const About = (props) => {
           </div>
 
           <div className="case_studies_wrapper">
-            {Project.slice(6, 9).map((project, prj) => (
+            {featuredCaseStudies.map((project, prj) => (
               <div className="case_study_block" key={prj}>
                 <div className="case_study_image">
                   <Image src={project.pImg} alt="Piontech - Cases" />
