@@ -46,7 +46,7 @@ const WhyUs = (props) => {
                 <div className="row align-items-center justify-content-lg-between">
                     <div className="col-lg-6">
                         <div className="image_wrap">
-                            <Image src={wImg} alt="Piontech - About"/>
+                            <Image src={wImg} alt="Engineer working on a fibre distribution rack"/>
                         </div>
                     </div>
                     <div className="col-lg-6">

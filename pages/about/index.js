@@ -1,11 +1,10 @@
-﻿import React, { Fragment, useState } from 'react';
+﻿import React, { Fragment } from 'react';
 import Header from '../../components/header/Header';
 import PageTitle from '../../components/pagetitle/PageTitle'
 import Scrollbar from '../../components/scrollbar/scrollbar'
 import Footer from '../../components/footer/Footer';
 import aImg from 'public/images/about/about_image_3.webp'
 import aImg2 from 'public/images/about/about_image_4.webp'
-import VideoDialog from '../../components/VideoDialog'
 import PolicySection from './Policy';
 import WhyUs from './WhyUs';
 import FeaturesSection from '../../components/FeaturesSection/FeaturesSection';
@@ -15,7 +14,6 @@ import Image from 'next/image';
 
 const AboutUsPage = (props) => {
 
-    const [isOpen, setOpen] = useState(false)
     return (
         <Fragment>
             <Header />
@@ -27,17 +25,12 @@ const AboutUsPage = (props) => {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className="image_wrap">
-                                        <Image src={aImg} alt="Piontech - About " />
+                                        <Image src={aImg} alt="Nairobi skyline, home of Piontech Systems" />
                                     </div>
                                 </div>
                                 <div className="col-lg-4">
                                     <div className="image_wrap position-relative">
-                                        <Image src={aImg2} alt="Piontech - About" />
-                                        <button className="video_btn ripple_effect" onClick={() => setOpen(true)}>
-                                            <span className="btn_icon">
-                                                <i className="fa-solid fa-play"></i>
-                                            </span>
-                                        </button>
+                                        <Image src={aImg2} alt="Fibre technician at work" />
                                     </div>
                                 </div>
                             </div>
@@ -80,7 +73,6 @@ const AboutUsPage = (props) => {
             </main>
             <Footer />
             <Scrollbar />
-            <VideoDialog isOpen={isOpen} onClose={() => setOpen(false)} videoId="7e90gBu4pas" />
         </Fragment>
     )
 };

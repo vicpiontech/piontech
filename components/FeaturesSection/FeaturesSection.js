@@ -10,27 +10,27 @@ import Image from 'next/image';
 
 const FunFact = [
     {
-        title: '25',
+        title: '5',
         subTitle: 'Years of experience',
         symbol: '+',
         icon: sIcon1,
     },
     {
-        title: '280',
-        subTitle: 'Success Stories',
+        title: '14',
+        subTitle: 'Projects Delivered',
         symbol: '+',
         icon: sIcon2,
     },
     {
-        title: '5.6',
-        subTitle: 'Companies Trust Us',
-        symbol: 'K+',
+        title: '12',
+        subTitle: 'Client Organisations',
+        symbol: '+',
         icon: sIcon3,
     },
     {
-        title: '100',
-        subTitle: 'Results Guaranteed',
-        symbol: '%',
+        title: '8',
+        subTitle: 'Service Lines',
+        symbol: '',
         icon: sIcon4,
     },
 
@@ -78,11 +78,11 @@ const FeaturesSection = (props) => {
                     <div className="col-lg-4">
                         <div className="our_world_employees">
                             <div className="image_wrap">
-                                <Image src={fimg} alt="Piontech - Employees Guoup" />
+                                <Image src={fimg} alt="Piontech team collaborating in Nairobi" />
                             </div>
                             <div className="content_wrap">
                                 <h3 className="title_text mb-0">
-                                    <b className="d-block">12000+</b> employees in 30 countries in Europe
+                                    <b className="d-block">Nairobi, Kenya</b> Headquartered here, serving East & Central Africa
                                 </h3>
                             </div>
                         </div>
