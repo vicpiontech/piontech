@@ -55,6 +55,7 @@
 		background-color: var(--bs-primary);
 		border: 1px solid var(--bs-primary);
 		box-shadow: var(--shadow-md);
+		filter: brightness(0.88);
 		.btn_label {
 			transform: translateY(-81%);
 		}

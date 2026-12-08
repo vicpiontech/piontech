@@ -15,7 +15,7 @@
 	&:hover {
 		.service_image {
 			img {
-				transform: scale(1.03);
+				transform: scale(1.06);
 			}
 		}
 	}
@@ -160,7 +160,7 @@
 	}
 
 	&:hover {
-		transform: translateY(-2px);
+		transform: translateY(-4px);
 		box-shadow: var(--shadow-lg);
 		.service_title a {
 			&:after {
@@ -286,7 +286,7 @@
 	transition: transform var(--duration-standard) var(--ease-standard), box-shadow var(--duration-standard) var(--ease-standard);
 
 	&:hover {
-		transform: translateY(-2px);
+		transform: translateY(-4px);
 		box-shadow: var(--shadow-lg);
 	}
 }
@@ -441,11 +441,11 @@
 	transition: transform 0.35s ease, box-shadow 0.35s ease;
 
 	&:hover {
-		transform: translateY(-2px);
+		transform: translateY(-4px);
 		box-shadow: var(--shadow-lg);
 
 		.service_portfolio_image img {
-			transform: scale(1.03);
+			transform: scale(1.06);
 		}
 
 		.service_portfolio_link i {

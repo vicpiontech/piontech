@@ -46,7 +46,7 @@ import cosmos from 'public/images/clients/Cosmos-Identity-Col.png'
 import machakosUniversity from 'public/images/clients/logo-mksu.png'
 import kemri from 'public/images/clients/kemri.png'
 import landscapeAlliance from 'public/images/clients/landscapealliance.png'
-import ringcentral from 'public/images/clients/client_logo_6.webp'
+import ringcentral from 'public/images/clients/ringcentral-logo.webp'
 import winasSacco from 'public/images/clients/client_logo_1.webp'
 import siteLogo from 'public/images/site_logo/site_logo.svg'
 
