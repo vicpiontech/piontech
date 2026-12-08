@@ -30,7 +30,7 @@ const FunFact = [
     {
         title: '8',
         subTitle: 'Service Lines',
-        symbol: '',
+        symbol: '+',
         icon: sIcon4,
     },
 
